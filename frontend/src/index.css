@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- PAGE MUST FILL FULL SCREEN ---------- */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+
+}
+
+/* Remove white borders / scrolling issues */
+body {
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+/* ---------- LOVABLE NAVBAR STYLING ---------- */
+nav a {
+  color: #166534 !important;     /* Green text */
+  text-decoration: none !important;
+  font-size: 18px !important;     /* Bigger font like Lovable */
+  font-weight: 600 !important;
+}
+
+nav a:visited {
+  color: #166534 !important;     /* Prevent purple color */
+}
+
+nav a:hover {
+  color: #0f3e1d !important;      /* Dark green hover */
+}
+
+/* Space between navbar menu items */
+nav {
+  gap: 24px !important;           /* 1 tab space look */
+}
